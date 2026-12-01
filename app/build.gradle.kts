@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.d4viddf.hyperbridge"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.d4viddf.hyperbridge"
