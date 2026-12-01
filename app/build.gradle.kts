@@ -7,14 +7,14 @@ plugins {
 
 android {
     namespace = "com.d4viddf.hyperbridge"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.d4viddf.hyperbridge"
         minSdk = 34
-        targetSdk = 37
-        versionCode = 48
-        versionName = "0.6.0"
+        targetSdk = 35
+        versionCode = 49
+        versionName = "0.6.0-ASL"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
