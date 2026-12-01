@@ -11,7 +11,7 @@ android {
 
     defaultConfig {
         applicationId = "com.d4viddf.hyperbridge"
-        minSdk = 35
+        minSdk = 34
         targetSdk = 37
         versionCode = 48
         versionName = "0.6.0"
